@@ -1,1 +1,1 @@
-Welcome to the bp-tictactoe-example wiki!
+[Specifications](https://github.com/isegorg/bp-tictactoe-example/wiki/Specifications)
