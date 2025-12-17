@@ -14,7 +14,7 @@
 
 <blockquote>
   <p><code>{"name":"move","data":{"row":&lt;row&gt;,"col":&lt;col&gt;},"type":"eventFired"}</code></p>
-  <p><code">{"name":"moveAccepted","data":{"player":&lt;player&gt;,"row":&lt;row&gt;,"col":&lt;col&gt;},"type":"eventFired"}</code></p>
+  <p><code">{"name":"moveAccepted","data":{"player":"&lt;player&gt;","row":&lt;row&gt;,"col":&lt;col&gt;},"type":"eventFired"}</code></p>
 </blockquote>
 
 <p>The first <em>move</em> event will generate a <em>moveAccepted</em> with player <em>X</em>, and from there it will alternate between player <em>O</em> and <em>X</em>.</p>
