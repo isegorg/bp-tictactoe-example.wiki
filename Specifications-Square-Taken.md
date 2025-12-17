@@ -121,3 +121,54 @@
     </tr>
   </tbody>
 </table>
+
+<h3>Non-consecutive movements</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>Input</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>{"name":"move","data":{"row":1, "col":1}}</code></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><strong>Output</strong></td>
+    </tr>
+    <tr>
+      <td><code>{"name":"move","data":{"row":1,"col":1},"type":"eventFired"}</code></td>
+    </tr>
+    <tr>
+      <td><code>{"name":"moveAccepted","data":{"row":1,"col":1,"player":"X"},"type":"eventFired"}</code></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><strong>Input</strong></td>
+    </tr>
+    <tr>
+      <td><code>{"name":"move","data":{"row":1,"col":2},"type":"eventFired"}</code></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><strong>Output</strong></td>
+    </tr>
+    <tr>
+      <td><code>{"name":"move","data":{"row":1,"col":2},"type":"eventFired"}</code></td>
+    </tr>
+    <tr>
+      <td><code>{"name":"moveAccepted","data":{"row":1,"col":2,"player":"O"},"type":"eventFired"}</code></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><strong>Input</strong></td>
+    </tr>
+    <tr>
+      <td><code>{"name":"move","data":{"row":1,"col":1},"type":"eventFired"}</code></td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center"><strong>Output</strong></td>
+    </tr>
+    <tr>
+      <td><code>NONE</code></td>
+    </tr>
+  </tbody>
+</table>
