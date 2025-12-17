@@ -1,1 +1,5 @@
 * [Alterning Turns](https://github.com/isegorg/bp-tictactoe-example/wiki/Alterning-Turns)
+* [Square Taken](https://github.com/isegorg/bp-tictactoe-example/wiki/Square-Taken)
+* [Player Wins](https://github.com/isegorg/bp-tictactoe-example/wiki/Player-Wins)
+* [Draw](https://github.com/isegorg/bp-tictactoe-example/wiki/Draw)
+* [Game Over](https://github.com/isegorg/bp-tictactoe-example/wiki/Game-Over)
