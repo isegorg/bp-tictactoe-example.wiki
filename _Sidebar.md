@@ -1,2 +1,1 @@
-**Specifications**
-* [Specifications Alterning Turns](Specifications Alterning Turns)
+[Alterning-Turns](https://github.com/isegorg/bp-tictactoe-example/wiki/Specifications-Alterning-Turns)
