@@ -1,4 +1,4 @@
-<h1>📘 Behavior: Player wins</h1>
+<h1>📘 Behavior: Player Wins</h1>
 
 <h2>1. Description</h2>
 
