@@ -47,7 +47,7 @@
       <td colspan="2" align="center"><strong>Input</strong></td>
     </tr>
     <tr>
-      <td><code>{"name":"move","data":{"row":1,"col":2},"type":"eventFired"}</code></td>
+      <td><code>{"name":"move","data":{"row":1,"col":2}}</code></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Output</strong></td>
@@ -62,7 +62,7 @@
       <td colspan="2" align="center"><strong>Input</strong></td>
     </tr>
     <tr>
-      <td><code>{"name":"move","data":{"row":1,"col":3},"type":"eventFired"}</code></td>
+      <td><code>{"name":"move","data":{"row":1,"col":3}}</code></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Output</strong></td>
@@ -100,7 +100,7 @@
       <td colspan="2" align="center"><strong>Input</strong></td>
     </tr>
     <tr>
-      <td><code>{"name":"move","data":{"row":2,"col":1},"type":"eventFired"}</code></td>
+      <td><code>{"name":"move","data":{"row":2,"col":1}}</code></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Output</strong></td>
@@ -115,7 +115,7 @@
       <td colspan="2" align="center"><strong>Input</strong></td>
     </tr>
     <tr>
-      <td><code>{"name":"move","data":{"row":3,"col":1},"type":"eventFired"}</code></td>
+      <td><code>{"name":"move","data":{"row":3,"col":1}}</code></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Output</strong></td>
@@ -153,7 +153,7 @@
       <td colspan="2" align="center"><strong>Input</strong></td>
     </tr>
     <tr>
-      <td><code>{"name":"move","data":{"row":2,"col":2},"type":"eventFired"}</code></td>
+      <td><code>{"name":"move","data":{"row":2,"col":2}}</code></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Output</strong></td>
@@ -168,7 +168,7 @@
       <td colspan="2" align="center"><strong>Input</strong></td>
     </tr>
     <tr>
-      <td><code>{"name":"move","data":{"row":3,"col":3},"type":"eventFired"}</code></td>
+      <td><code>{"name":"move","data":{"row":3,"col":3}}</code></td>
     </tr>
     <tr>
       <td colspan="2" align="center"><strong>Output</strong></td>
